@@ -1,0 +1,21 @@
+{
+  "one-use": [
+    "rob",
+    "swap",
+    "bomb",
+    "kill",
+    "wipe_team",
+    "mirror",
+    "shield",
+    "bank",
+    "double_points",
+    "gift",
+    "choose_square",
+    "5000 points"
+  ],
+  "multi-use": [
+    ["3000 points", 2],
+    ["1000 points", 10],
+    ["250 points", 25]
+  ]
+}
